@@ -94,9 +94,3 @@ An automated bookkeeping tool for two restaurants. It calculates payroll and cat
 ## Toolbox
 
 Lean 4 and mathlib · Python · C# · JavaScript · LaTeX · Odoo ERP · DCF and financial forecasting models
-
-## Also
-
-- Stanford Pre-Business Association (1 of 37 selected from about 220 applicants)
-- 1st in California and 9th in the US in Congressional Debate
-- Learning Mandarin, studying no-limit hold'em, losing sleep over fantasy football
